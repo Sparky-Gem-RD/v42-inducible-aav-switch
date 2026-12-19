@@ -1,0 +1,3 @@
+junction,kind,pos_1based,role,mono_sai,concat_sai,mono_pang_usage,concat_pang_usage,maxent,tier1_bulge,exon_P3xP5,smn2_leak_warn,gate_pass
+01_Tc_iPA_Gated_5ss,donor,390,GATED_TC_IPA,0.9963,0.988,0.787,0.6488,9.88,False,,False,True
+02_Tc_iPA_Gated_3ss,acceptor,565,GATED_TC_IPA,0.9988,0.9963,0.8085,0.7559,13.91,False,,False,True

@@ -1,0 +1,15 @@
+{
+  "asp20_res34_CG_to_DNA_A": 3.48,
+  "asp20_res209_CG_to_DNA_A": 3.54,
+  "nls_per_residue_rsasa_pct": {
+    "4_PRO": 75.4,
+    "5_ALA": 62.1,
+    "6_ALA": 54.5,
+    "7_LYS": 81.7,
+    "8_ARG": 81.2,
+    "9_VAL": 26.5,
+    "10_LYS": 65.4,
+    "11_LEU": 58.7,
+    "12_ASP": 30.8
+  }
+}

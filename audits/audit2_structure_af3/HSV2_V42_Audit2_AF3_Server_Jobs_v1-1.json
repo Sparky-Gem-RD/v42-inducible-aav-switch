@@ -1,0 +1,292 @@
+[
+  {
+    "name": "V42_Audit2_01_Full_Holo_DNA_RNA_Mg_s101",
+    "modelSeeds": [
+      101
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MAGPAAKRVKLDGSGNTKYNEEFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDEIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLELKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAGSAGSGGSEEGSQSTSGSQSGGSGSGNTKYNKKFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDRIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLKLKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAVLDSLSEKGSGGSAVPETRPNHTIFINNLNEKIKKDELKKSLYAIFSQFGQILDILVSRSLKMRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSNIIAKMKGTF",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAAACGTCGTGAGACAGTTTG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAACTGTCTCACGACGTTTTG",
+          "count": 1
+        }
+      },
+      {
+        "rnaSequence": {
+          "sequence": "CUGAUCAUUGCGUUCCGAUCAG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "MG",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "V42_Audit2_01_Full_Holo_DNA_RNA_Mg_s202",
+    "modelSeeds": [
+      202
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MAGPAAKRVKLDGSGNTKYNEEFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDEIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLELKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAGSAGSGGSEEGSQSTSGSQSGGSGSGNTKYNKKFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDRIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLKLKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAVLDSLSEKGSGGSAVPETRPNHTIFINNLNEKIKKDELKKSLYAIFSQFGQILDILVSRSLKMRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSNIIAKMKGTF",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAAACGTCGTGAGACAGTTTG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAACTGTCTCACGACGTTTTG",
+          "count": 1
+        }
+      },
+      {
+        "rnaSequence": {
+          "sequence": "CUGAUCAUUGCGUUCCGAUCAG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "MG",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "V42_Audit2_01_Full_Holo_DNA_RNA_Mg_s303",
+    "modelSeeds": [
+      303
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MAGPAAKRVKLDGSGNTKYNEEFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDEIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLELKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAGSAGSGGSEEGSQSTSGSQSGGSGSGNTKYNKKFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDRIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLKLKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAVLDSLSEKGSGGSAVPETRPNHTIFINNLNEKIKKDELKKSLYAIFSQFGQILDILVSRSLKMRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSNIIAKMKGTF",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAAACGTCGTGAGACAGTTTG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAACTGTCTCACGACGTTTTG",
+          "count": 1
+        }
+      },
+      {
+        "rnaSequence": {
+          "sequence": "CUGAUCAUUGCGUUCCGAUCAG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "MG",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "V42_Audit2_01_Full_Holo_DNA_RNA_Mg_s404",
+    "modelSeeds": [
+      404
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MAGPAAKRVKLDGSGNTKYNEEFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDEIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLELKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAGSAGSGGSEEGSQSTSGSQSGGSGSGNTKYNKKFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDRIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLKLKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAVLDSLSEKGSGGSAVPETRPNHTIFINNLNEKIKKDELKKSLYAIFSQFGQILDILVSRSLKMRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSNIIAKMKGTF",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAAACGTCGTGAGACAGTTTG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAACTGTCTCACGACGTTTTG",
+          "count": 1
+        }
+      },
+      {
+        "rnaSequence": {
+          "sequence": "CUGAUCAUUGCGUUCCGAUCAG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "MG",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "V42_Audit2_01_Full_Holo_DNA_RNA_Mg_s505",
+    "modelSeeds": [
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MAGPAAKRVKLDGSGNTKYNEEFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDEIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLELKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAGSAGSGGSEEGSQSTSGSQSGGSGSGNTKYNKKFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDRIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLKLKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAVLDSLSEKGSGGSAVPETRPNHTIFINNLNEKIKKDELKKSLYAIFSQFGQILDILVSRSLKMRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSNIIAKMKGTF",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAAACGTCGTGAGACAGTTTG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAACTGTCTCACGACGTTTTG",
+          "count": 1
+        }
+      },
+      {
+        "rnaSequence": {
+          "sequence": "CUGAUCAUUGCGUUCCGAUCAG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "MG",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "V42_Audit2_02_FailDead_8aa_IDT_Stub_s101",
+    "modelSeeds": [
+      101
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MAGPAAKRVKLDGSGNTKYNEEFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDEIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLELKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAGSAGSGSGNTKYNKKFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDRIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLKLKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAVLDSLSEKGSGGSAVPETRPNHTIFINNLNEKIKKDELKKSLYAIFSQFGQILDILVSRSLKMRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSNIIAKMKGTF",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAAACGTCGTGAGACAGTTTG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAACTGTCTCACGACGTTTTG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "MG",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "V42_Audit2_03_Dom2_Homodimer_Repulsion_s101",
+    "modelSeeds": [
+      101
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "NTKYNKKFLLYLAGFVDGDGSIIAQIKPNQSYKFKHQLSLTFQVTQKTQRRWFLDKLVDRIGVGYVRDRGSVSDYILSEIKPLHNFLTQLQPFLKLKQKQANLVLKIIEQLPSAKESPDKFLEVCTWVDQIAALNDSKTRKTTSETVRAVLDSLSEK",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAAACGTCGTGAGACAGTTTG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAAACTGTCTCACGACGTTTTG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "MG",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "V42_Audit2_04_SNRPA_U1hpII_O2_Control_s101",
+    "modelSeeds": [
+      101
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "AVPETRPNHTIFINNLNEKIKKDELKKSLYAIFSQFGQILDILVSRSLKMRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSNIIAKMKGTF",
+          "count": 1
+        }
+      },
+      {
+        "rnaSequence": {
+          "sequence": "CUGAUCAUUGCGUUCCGAUCAG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

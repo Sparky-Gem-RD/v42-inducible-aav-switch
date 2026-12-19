@@ -1,0 +1,30 @@
+{
+  "assembler_version": "v1.4",
+  "provenance": {
+    "AAV2_ITR": "Canonical WT AAV2 145 bp (flip / RC)",
+    "ITR_NRSE_Breaker": "6-bp pure-purine 0-AG breaker (GGAAAA)",
+    "Promoter": "2x canonical 21-bp RE1/NRSE + Tornoe 2002 164-bp JeT (US6555674B2)",
+    "U1hpII_O2": "Exact 29-bp Exon 1 (7-bp leader + 6-bp C-G closed stem + canonical 10-nt A6G/C7U loop ATTGCGTTCC)",
+    "SMN2_Introns": "Ensembl GRCh38 chr5:70076389..70076701 (1)",
+    "STRN3_Intron2A": "Ensembl GRCh38 chr14:52875358..52875479:-1",
+    "FOXM1_Intron2B": "Ensembl GRCh38 chr12:2864196..2864319:-1",
+    "HBB_EJC_and_Ex3TerminalCap": "Ensembl GRCh38 chr11:5226800..5226929:-1 + chr11:5225547..5225726:-1 (180-bp cap native identity=96.1%; leader=GAAGAAGGAGACCAG)",
+    "SNRPA_2_101": "UniProt:P09012[2-101;Y13F/D92N]",
+    "MegaRS1_Scaffold": "PDB:1G9Y I-CreI Day-0 structural proxy (Dom1 M1G/K7E/K96E; Dom2 dM1 N2..K158/E8K/E61R)",
+    "PolyA": "Levitt 1989 49-bp spA (1-bp BglII cryptic-3'ss fix: TAGATC->TACATC)",
+    "Tc_iPA_Architecture": "P1-clamped cb32 PAS switch (AUDIT1_PASS locked)"
+  },
+  "lengths_bp": {
+    "pV4.2-Tandem": 3136,
+    "pV4.2-SingleRisdiON1": 2854,
+    "pV4.2-Tc-iPA": 2370
+  },
+  "intron_identities_pct": {
+    "Intron1A_vs_2A": 39.06,
+    "Intron1B_vs_2B": 39.61
+  },
+  "calibrated_me3": {
+    "RisdiON1_3ss": 5.63,
+    "RisdiON2_3ss": 6.3
+  }
+}

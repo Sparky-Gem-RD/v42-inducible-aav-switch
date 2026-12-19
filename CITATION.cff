@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "V4.2-Freeze: Compact Inducible Dual-Gate and Copy-Number Clamped AAV Gene-Circuit Architecture"
+message: "If you use, critique, or build upon these gene-circuit designs, sequences, or audit scripts, please cite this repository (or its associated Zenodo DOI)."
+type: dataset
+authors:
+  - name: "Sparky & Gem R&D"
+    website: "https://github.com/sparky-gem-rd"
+repository-code: "https://github.com/sparky-gem-rd/v42-inducible-aav-switch"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: "CC0-1.0"
+keywords:
+  - "AAV gene therapy"
+  - "RNA splicing switch"
+  - "Risdiplam"
+  - "SNRPA autoregulatory clamp"
+  - "meganuclease"
+  - "HSV-2"
+  - "AlphaFold 3"
+  - "ViennaRNA"
+  - "open science"
+  - "Sparky & Gem R&D"
+abstract: >-
+  Open-science computational design package and pre-registered BSL-1 wet-lab
+  falsification protocol for V4.2-Freeze, a 3,136 bp single-vector inducible
+  gene-circuit architecture combining tandem Risdiplam-responsive splicing
+  gates (RisdiON-1 x RisdiON-2) with a C-terminal SNRPA-101 [Y13F/D92N]
+  copy-number clamp for AAV-delivered homing endonucleases. Includes frozen
+  v1.4 core sequences, an 11-plasmid (25,929 bp) Stage-0 test panel, and
+  reproducible dual-topology splicing, AlphaFold 3 structural co-folding,
+  ViennaRNA 2.6 thermodynamic, NetMHCpan 4.1 HLA-I, and human DRG kinome
+  computational audits. Released openly by Sparky & Gem R&D.

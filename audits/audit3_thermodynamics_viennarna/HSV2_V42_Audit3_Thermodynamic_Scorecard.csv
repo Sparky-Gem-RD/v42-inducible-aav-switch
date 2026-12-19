@@ -1,0 +1,11 @@
+gate,context,window_nt,mfe_hairpin_ss,window_mfe_dg,stem_mean_Ppair,stem_min_Ppair,loop_mean_Punp,hairpin_max_Pcross,hairpin_mean_Pcross,gate_pass
+3A_U1hpII_O2,Tandem_preMRNA_120nt (Exon1+In1A),120,((((((..........)))))),-25.9,0.9991,0.9968,0.9887,0.0,0.0,True
+3A_U1hpII_O2,Tandem_DualON_mRNA_150nt (Ex1+R1+Ex2A),150,((((((..........)))))),-44.7,0.9967,0.9922,0.9881,0.0069,0.0008,True
+3A_U1hpII_O2,Tc_iPA_preMRNA_120nt (Ex1+TcIntron),120,((((((..........)))))),-34.3,0.999,0.9967,0.9887,0.0,0.0,True
+3B_Zero_G4_Sweep,pV4.2-Tandem_transcribed (2630 nt),2630,regex_G4=0 | vienna_G4_win=0,,,,,,,True
+3B_Zero_G4_Sweep,pV4.2-SingleRisdiON1_transcribed (2348 nt),2348,regex_G4=0 | vienna_G4_win=0,,,,,,,True
+3B_Zero_G4_Sweep,pV4.2-Tc-iPA_transcribed (1864 nt),1864,regex_G4=0 | vienna_G4_win=0,,,,,,,True
+3B_Kozak_Scanning,DualON_Kozak_60nt (ACCACC-AUG),60,))).((.((((((..,-15.7,,,0.3536,,,False
+3C_Tc_iPA_cb32_P1_Breathing,pV4.2-Tc-iPA_v1.4_intron174,174,.(((((((((....)))))))))).,-21.2,0.8731,0.4032,0.4256,0.1231,,True
+3D_RisdiON_5ss_Access,RisdiON1_5ss_bp585_90nt (AGGA|GUAAGU),90,(((......),-21.9,,,0.6667,0.9694,,True
+3D_RisdiON_5ss_Access,RisdiON2_5ss_bp1415_90nt (AGGA|GUAAGU),90,..)))..((.,-17.0,,,0.4499,0.5068,,True

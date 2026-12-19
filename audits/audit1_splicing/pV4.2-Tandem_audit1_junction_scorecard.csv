@@ -1,0 +1,11 @@
+junction,kind,pos_1based,role,mono_sai,concat_sai,mono_pang_usage,concat_pang_usage,maxent,tier1_bulge,exon_P3xP5,smn2_leak_warn,gate_pass
+01_Exon1_Constit_5ss,donor,390,CONSTITUTIVE,0.9923,0.9636,0.7594,0.4914,10.86,False,,False,True
+02_RisdiON1_Induc_3ss,acceptor,529,POISED_RISDION,0.2135,0.2192,0.0714,0.0336,5.63,False,0.0601,False,True
+03_RisdiON1_Induc_5ss,donor,585,POISED_RISDION,0.2812,0.221,0.0542,0.0226,8.57,True,0.0601,False,True
+04_Exon2A_Constit_3ss,acceptor,742,CONSTITUTIVE,0.9989,0.9983,0.8116,0.665,9.04,False,,False,True
+05_Exon2A_Constit_5ss,donor,1234,CONSTITUTIVE,0.9992,0.9986,0.8284,0.6828,10.86,False,,False,True
+06_RisdiON2_Induc_3ss,acceptor,1363,POISED_RISDION,0.4026,0.3953,0.1585,0.1101,6.3,False,0.0898,False,True
+07_RisdiON2_Induc_5ss,donor,1415,POISED_RISDION,0.223,0.2083,0.13,0.0885,8.57,True,0.0898,False,True
+08_Exon2B_Constit_3ss,acceptor,1570,CONSTITUTIVE,0.9988,0.9989,0.7669,0.6783,12.53,False,,False,True
+09_EJC_3UTR_Constit_5ss,donor,2388,CONSTITUTIVE,0.9997,0.9997,0.6467,0.6119,10.86,False,,False,False
+10_EJC_3UTR_Constit_3ss,acceptor,2519,CONSTITUTIVE,0.9881,0.9881,0.7618,0.7112,15.75,False,,False,True

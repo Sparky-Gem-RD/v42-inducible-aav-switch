@@ -1,0 +1,7 @@
+junction,kind,pos_1based,role,mono_sai,concat_sai,mono_pang_usage,concat_pang_usage,maxent,tier1_bulge,exon_P3xP5,smn2_leak_warn,gate_pass
+01_Exon1_Constit_5ss,donor,390,CONSTITUTIVE,0.9915,0.9556,0.7661,0.5245,10.86,False,,False,True
+02_RisdiON1_Induc_3ss,acceptor,529,POISED_RISDION,0.2016,0.1892,0.0889,0.0542,5.63,False,0.0663,False,True
+03_RisdiON1_Induc_5ss,donor,585,POISED_RISDION,0.329,0.2372,0.0602,0.0281,8.57,True,0.0663,False,True
+04_Exon2_Constit_3ss,acceptor,742,CONSTITUTIVE,0.9992,0.9988,0.8438,0.7274,9.04,False,,False,True
+05_EJC_3UTR_Constit_5ss,donor,2106,CONSTITUTIVE,0.9997,0.9996,0.7185,0.6701,10.86,False,,False,True
+06_EJC_3UTR_Constit_3ss,acceptor,2237,CONSTITUTIVE,0.9859,0.9866,0.7502,0.6911,15.75,False,,False,True

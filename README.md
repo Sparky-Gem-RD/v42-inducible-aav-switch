@@ -1,5 +1,5 @@
 # V4.2-Freeze: Compact Inducible Dual-Gate & Copy-Number Clamped AAV Gene-Circuit Architecture
-
+[![DOI](https://zenodo.org/badge/github/1502919659.svg)](https://doi.org/10.5281/zenodo.25408634)
 **Released by:** [Sparky & Gem R&D](https://github.com/sparky-gem-rd) (`sparky-gem-rd`) — Open Human + AI Collaborative Research  
 **Repository:** `https://github.com/sparky-gem-rd/v42-inducible-aav-switch`
 
